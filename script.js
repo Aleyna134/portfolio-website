@@ -5,11 +5,12 @@ const translations = {
         nav_projects: "Projeler",
         nav_experience: "Deneyim & Eğitim",
         nav_contact: "İletişim",
-        hero_greeting: "Merhaba, ben",
+        hero_greeting: "merhaba, ben",
         hero_name: "ALEYNA KARAAĞAÇ",
         hero_title: "Gazi Üniversitesi • Bilgisayar Mühendisliği",
-        hero_tagline: "Web ve mobil platformlarda yüksek performanslı sistemler ve yenilikçi yapay zekâ çözümleri geliştiriyorum.",
-        hero_cta: "Projelerimi Gör",
+        hero_tagline: "Yapay zekâ, güvenilir backend sistemleri ve ölçeklenebilir yazılım çözümleri geliştiriyorum.",
+        hero_cta: "Projelerimi Keşfet",
+        hero_cv: "CV'mi Görüntüle",
         about_title: "Hakkımda",
         about_text: "Backend sistemler, otomasyon teknolojileri ve yapay zekâ destekli web/mobil uygulamalar üzerine çalışan dördüncü sınıf bilgisayar mühendisliği öğrencisiyim. Takım projelerinde aktif rol alarak güvenli, ölçeklenebilir ve kullanıcı odaklı yazılım çözümleri geliştirmeye odaklanıyorum.",
         skills_title: "Teknik Yetenekler",
@@ -20,37 +21,35 @@ const translations = {
         skill_ai: "AI/ML & Veri Bilimi",
         skill_devops: "DevOps & Araçlar",
         projects_title: "Projeler",
-        proj_drivermind_title: "DriverMind AI – Real-Time Driver Behaviour Risk Prediction",
+        proj_drivermind_title: "DriverMind AI – Gerçek Zamanlı Sürücü Davranışı Risk Tahmini",
         proj_drivermind_date: "Temmuz 2026",
-        proj_drivermind_desc: "UAH-DriveSet çoklu sensör verileri (GPS, ivmeölçer, şerit takibi vs.) kullanarak sürücü davranışını (Normal / Drowsy / Aggressive) sınıflandıran LSTM tabanlı bir derin öğrenme modeli geliştirerek gerçek zamanlı risk analiz dashboard'u oluşturdum. Ayrıca ResNet50 ve Optical Flow tabanlı görüntü işleme yaklaşımlarını değerlendirdim.",
-        proj_forensic_title: "ForensicChain – Digital Evidence Integrity Platform",
+        proj_drivermind_desc: "UAH-DriveSet çok sensörlü verisiyle sürücü davranışını (Normal / Yorgun / Agresif) sınıflandıran bir LSTM modeli geliştirdim ve sonuçları gerçek zamanlı risk analizi panelinde sundum. Veri sızıntısını önlemek için Leave-One-Trip-Group Split doğrulaması ile %74 Macro F1 elde ettim. Eğitimi kararlı hâle getirmek ve overfitting'i azaltmak için early stopping ve gradient clipping uyguladım. Görsel girdi için ResNet50 ve Optical Flow'u da denedim.",
+        proj_forensic_title: "ForensicChain – Dijital Delil Bütünlüğü Platformu",
         proj_forensic_date: "Haziran 2026",
-        proj_forensic_desc: "Dijital delillerin bütünlüğünü doğrulamak ve chain-of-custody süreçlerini yönetmek için mikroservis tabanlı bir adli bilişim platformu geliştirildi. Evidence ingestion, hash verification ve immutable ledger akışlarının geliştirilmesinde görev aldım.",
-        proj_ci_title: "CI Automation System",
+        proj_forensic_desc: "Dijital delillerin güvenli toplanması, bütünlük doğrulaması (SHA-256, RSA-2048) ve Chain of Custody takibi için mikroservis tabanlı bir adli bilişim platformunun Evidence Collector, Hash & Sign ve Immutable Ledger servislerini geliştirdim.",
+        proj_ci_title: "CI Otomasyon Sistemi",
         proj_ci_date: "Mayıs 2026",
-        proj_ci_desc: "GitHub repository'lerindeki kod değişikliklerini otomatik algılayarak build, test ve pipeline süreçlerini yöneten bir CI otomasyon sistemi geliştirildi. Runner modülünün step execution ve log toplama mekanizmaları kısımlarında görev aldım.",
+        proj_ci_desc: "GitHub depolarındaki değişiklikleri webhook'larla algılayıp build/test pipeline'larını Docker konteynerlerinde yöneten bir CI otomasyon sisteminin Runner modülünü (adım çalıştırma ve log toplama) geliştirdim.",
         proj1_title: "PromptGuard – LLM Security Gateway",
         proj1_date: "Nisan 2026",
-        proj1_desc: "LLM tabanlı sistemlerde kişisel veri sızıntısı ve etik ihlalleri önlemek amacıyla PII detection, ethics analysis ve decision engine modüllerinden oluşan çok katmanlı bir güvenlik gateway geliştirildi. Ethics analysis ve decision engine kısımlarında görev aldım.",
+        proj1_desc: "LLM tabanlı uygulamalarda kişisel veri sızıntısını ve etik ihlalleri önlemek için PII tespiti, veri maskeleme ve içerik analizi katmanlarından oluşan çok katmanlı bir security gateway geliştirdim. Kural tabanlı ve LLM tabanlı hibrit PII ve etik analiz modüllerinin sonuçlarını birleştiren Decision Engine'in geliştirilmesine katkı sağladım.",
         proj2_title: "Trafik Kazası Risk Tahmini",
         proj2_date: "Ocak 2026",
-        proj2_desc: "Trafik kazası verileri (200k+ kayıt) üzerinde veri ön işleme, feature engineering ve makine öğrenmesi teknikleri kullanarak kaza şiddeti tahmini yapan bir model geliştirildi ve sonuçları kullanıcıya sunan bir analiz dashboard'u oluşturuldu.",
+        proj2_desc: "200 binden fazla kayıt içeren trafik kazası verisi üzerinde veri ön işleme ve feature engineering yaparak kaza şiddetini tahmin eden bir Random Forest modeli geliştirdim. Sınıf dengesizliğini SMOTE ile giderdim, modelin kararlarını SHAP ile yorumladım ve sonuçları Streamlit tabanlı bir analiz panelinde sundum.",
         proj3_title: "Kariyer Portalı",
         proj3_date: "Ağustos 2025",
-        proj3_desc: "Rol tabanlı kullanıcı yönetimi (Admin/İşveren/Aday), iş ilanı oluşturma ve başvuru sistemi, CV yönetimi ve profil oluşturma özelliklerini içeren bir web uygulaması geliştirdim.",
+        proj3_desc: "ASP.NET Core MVC ve Entity Framework Core ile rol tabanlı (yönetici, işveren, aday) bir işe alım web uygulaması geliştirdim. İlan oluşturma, başvuru takibi, CV yönetimi ve profil oluşturma özelliklerini ekledim; ASP.NET Identity ile kimlik doğrulama, rol tabanlı yetkilendirme ve CSRF korumasını uyguladım.",
         proj4_title: "Sunum Koçu AI",
         proj4_date: "Haziran 2025",
-        proj4_desc: "Yapay zekâ destekli bir sunum analiz platformu geliştirerek video ve ses verileri üzerinden beden dili, göz teması, ses tonu ve konuşma akıcılığı analizleri gerçekleştiren bir web uygulaması tasarladım.",
-        proj5_title: "Gazi Kampüs",
-        proj5_date: "Nisan 2024",
-        proj5_desc: "Öğrencilerin üniversite hayatları boyunca onlara yardımcı olabilecek mobil uygulama geliştirildi.",
+        proj4_desc: "Video ve ses kayıtları üzerinden beden dili, göz teması, ses tonu ve konuşma akıcılığını analiz eden yapay zekâ destekli bir sunum koçu web uygulaması geliştirdim. Konuşmayı OpenAI Whisper ile metne çevirip GPT ile geri bildirim ürettim; görüntü analizinde MediaPipe ve OpenCV, ses analizinde Librosa kullandım.",
         exp_edu_title: "Deneyim & Eğitim",
-        exp_title: "Deneyim & Gönüllü Çalışmalar",
+        exp_title: "Deneyim",
+        vol_title: "Gönüllü Çalışmalar",
         edu_title: "Eğitim",
         exp1_title: "Yazılım Geliştirici Stajyeri",
-        exp1_company: "May Cyber Technology | Ankara",
+        exp1_company: "May Siber Teknoloji | Ankara",
         exp1_date: "Temmuz 2025 – Ağustos 2025",
-        exp1_desc: "ODTÜ Teknokent'te yapmış olduğum bu stajda kullanıcı yönetimi, iş başvuru ilişkileri ve yönetici paneli modülleri geliştirdim.",
+        exp1_desc: "ODTÜ Teknokent'te ASP.NET Core MVC ve Entity Framework Core ile yönetici, işveren ve aday rollerine sahip bir işe alım web uygulaması geliştirdim. Uygulama ilan oluşturma, başvuru takibi ve CV yönetimi özelliklerini içeriyor. ASP.NET Identity ile kimlik doğrulama, rol tabanlı yetkilendirme ve CSRF korumasını uyguladım.",
         edu1_title: "Bilgisayar Mühendisliği (Lisans)",
         edu1_company: "Gazi Üniversitesi",
         edu1_date: "2022 – Günümüz",
@@ -63,9 +62,17 @@ const translations = {
         exp3_company: "Herkes İçin Havacılık Derneği",
         exp3_date: "Kasım 2024 – Mayıs 2025",
         exp3_desc: "Afiş ve video tasarımı ile reklamcılık alanlarında çalıştım. Kuruluşların görünürlüğünü artırmak için yaratıcı içerikler ürettim.",
+        exp4_title: "Araştırmacı",
+        exp4_company: "Gazi AI Center | Ankara",
+        exp4_date: "Kasım 2026 – Günümüz",
+        exp4_desc: "Gazi Üniversitesi Yapay Zekâ ve Büyük Veri Analitiği, Güvenlik Uygulama ve Araştırma Merkezi'nde çok ajanlı büyük dil modeli (LLM) sistemlerinde hiyerarşik iş birliği ve koordinasyon mekanizmaları üzerine araştırma yürütüyorum. Local/Global Yönetici mimarilerinde bilgi aktarımı ve karar birleştirmenin doğruluk, hata yayılımı ve token maliyetine etkisini inceliyorum.",
+        exp5_title: "Yapay Zekâ Geliştirici Stajyeri",
+        exp5_company: "2C Bilgi Teknolojileri | Uzaktan",
+        exp5_date: "Haziran 2026 – Temmuz 2026",
+        exp5_desc: "DriverMind AI projesinde UAH-DriveSet çok sensörlü veri seti üzerinde veri analizi ve ön işleme yaptım. Sürücü davranışı sınıflandırması için PyTorch modelleri geliştirdim; nihai LSTM modeli %74 Macro F1'e ulaştı.",
         edu2_title: "Lise Eğitimi",
         edu2_company: "Şehit Oğuzhan Yaşar Anadolu Lisesi",
-        edu2_date: "2017 – 2020",
+        edu2_date: "2018 – 2021",
         edu2_desc: "Diploma Notu: 95.4",
         nav_languages: "Yabancı Diller",
         languages_title: "Yabancı Diller & Sınavlar",
@@ -97,11 +104,12 @@ const translations = {
         nav_experience: "Experience & Education",
         nav_languages: "Languages",
         nav_contact: "Contact",
-        hero_greeting: "Hello, I am",
+        hero_greeting: "hello, I am",
         hero_name: "ALEYNA KARAAĞAÇ",
         hero_title: "Gazi University • Computer Engineering",
-        hero_tagline: "Developing high-performance systems and innovative AI solutions across web and mobile platforms.",
-        hero_cta: "View My Work",
+        hero_tagline: "I build AI, reliable backend systems and scalable software solutions.",
+        hero_cta: "Explore My Projects",
+        hero_cv: "View My CV",
         about_title: "About Me",
         about_text: "I am a fourth-year computer engineering student specializing in backend systems, automation technologies, and AI-powered web/mobile applications. I focus on developing secure, scalable, and user-centric software solutions by taking active roles in team projects.",
         skills_title: "Technical Skills",
@@ -112,37 +120,35 @@ const translations = {
         skill_ai: "AI/ML & Data Science",
         skill_devops: "DevOps & Tools",
         projects_title: "Projects",
-        proj_drivermind_title: "DriverMind AI – Real-Time Driver Behaviour Risk Prediction",
+        proj_drivermind_title: "DriverMind AI – Real-Time Driver Behavior Risk Prediction",
         proj_drivermind_date: "July 2026",
-        proj_drivermind_desc: "Developed an LSTM-based deep learning model to classify driver behavior (Normal / Drowsy / Aggressive) using UAH-DriveSet multi-sensor data (GPS, accelerometer, lane tracking, etc.) and created a real-time risk analysis dashboard. Evaluated ResNet50 and Optical Flow-based image processing approaches.",
+        proj_drivermind_desc: "Built an LSTM model classifying driver behavior (Normal / Drowsy / Aggressive) from UAH-DriveSet multi-sensor data, served through a real-time risk analysis dashboard. Achieved 74% Macro F1 using Leave-One-Trip-Group split validation to prevent data leakage; applied early stopping and gradient clipping for stable training and to reduce overfitting; evaluated ResNet50 and Optical Flow-based approaches for visual input.",
         proj_forensic_title: "ForensicChain – Digital Evidence Integrity Platform",
         proj_forensic_date: "June 2026",
-        proj_forensic_desc: "Developed a microservice-based digital forensics platform to verify the integrity of digital evidence and manage chain-of-custody processes. Contributed to the development of evidence ingestion, hash verification, and immutable ledger pipelines.",
+        proj_forensic_desc: "Developed the Evidence Collector, Hash & Sign and Immutable Ledger services of a microservice-based digital forensics platform for secure evidence collection, integrity verification (SHA-256, RSA-2048) and Chain of Custody tracking.",
         proj_ci_title: "CI Automation System",
         proj_ci_date: "May 2026",
-        proj_ci_desc: "Developed a CI automation system that automatically detects code changes in GitHub repositories and manages build, test, and pipeline processes. Contributed to the runner module's step execution and log collection mechanisms.",
+        proj_ci_desc: "Developed the Runner module (step execution and log collection) of a CI automation system that detects changes in GitHub repositories via webhooks and manages build/test pipelines in Docker containers.",
         proj1_title: "PromptGuard – LLM Security Gateway",
         proj1_date: "April 2026",
-        proj1_desc: "Developed a multi-layered security gateway consisting of PII detection, ethics analysis, and decision engine modules to prevent personal data leaks and ethical violations in LLM-based systems. Contributed to the ethics analysis and decision engine components.",
+        proj1_desc: "Developed a multi-layered security gateway for LLM-based applications with PII detection, data masking and content analysis layers to prevent personal data leakage and ethical violations. Contributed to the Decision Engine, which combines results from hybrid rule-based and LLM-based PII and ethics analysis modules.",
         proj2_title: "Traffic Accident Risk Prediction",
         proj2_date: "January 2026",
-        proj2_desc: "Developed a model predicting accident severity using data preprocessing, feature engineering, and ML techniques on traffic accident data (200k+ records), and created an analysis dashboard to present findings to users.",
+        proj2_desc: "Developed a Random Forest model predicting accident severity through data preprocessing and feature engineering on a traffic accident dataset of 200k+ records. Addressed class imbalance with SMOTE, interpreted model decisions with SHAP and presented the results in a Streamlit-based analysis dashboard.",
         proj3_title: "Career Portal",
         proj3_date: "August 2025",
-        proj3_desc: "Developed a web application featuring role-based user management (Admin/Employer/Candidate), job posting and application systems, CV management, and profile creation capabilities.",
+        proj3_desc: "Developed a role-based recruitment web application (admin, employer, candidate) with ASP.NET Core MVC and Entity Framework Core. Built job posting, application tracking, CV management and profile creation features; implemented authentication, role-based authorization and CSRF protection with ASP.NET Identity.",
         proj4_title: "Presentation Coach AI",
         proj4_date: "June 2025",
-        proj4_desc: "Designed an AI-supported presentation analysis web application that analyzes body language, eye contact, tone of voice, and speech fluency through video and audio data.",
-        proj5_title: "Gazi Campus",
-        proj5_date: "April 2024",
-        proj5_desc: "Developed a mobile application to assist students throughout their university lives.",
+        proj4_desc: "Developed an AI-powered presentation coach web application that analyzes body language, eye contact, tone of voice and speech fluency from video and audio recordings. Transcribed speech with OpenAI Whisper and generated feedback with GPT; used MediaPipe and OpenCV for video analysis and Librosa for audio analysis.",
         exp_edu_title: "Experience & Education",
-        exp_title: "Experience & Volunteer Work",
+        exp_title: "Experience",
+        vol_title: "Volunteer Work",
         edu_title: "Education",
         exp1_title: "Software Developer Intern",
         exp1_company: "May Cyber Technology | Ankara, Turkey",
         exp1_date: "July 2025 – August 2025",
-        exp1_desc: "Developed user management, job application relations, and admin panel modules during this internship at ODTÜ Teknokent.",
+        exp1_desc: "At METU Technopolis, developed a role-based recruitment web application (admin, employer, candidate) with job posting, application tracking and CV management using ASP.NET Core MVC and Entity Framework Core. Implemented authentication, role-based authorization and CSRF protection with ASP.NET Identity.",
         edu1_title: "Computer Engineering (BSc)",
         edu1_company: "Gazi University",
         edu1_date: "2022 – Present",
@@ -155,9 +161,17 @@ const translations = {
         exp3_company: "Herkes İçin Havacılık Derneği",
         exp3_date: "November 2024 – May 2025",
         exp3_desc: "Worked in advertising with poster and video design. Produced creative content to increase the visibility of organizations.",
+        exp4_title: "Researcher",
+        exp4_company: "Gazi AI Center | Ankara, Turkey",
+        exp4_date: "November 2026 – Present",
+        exp4_desc: "Conducting research on hierarchical collaboration and coordination mechanisms in multi-agent Large Language Model (LLM) systems at Gazi University's Artificial Intelligence and Big Data Analytics, Security Application and Research Center. Investigating how information transfer and decision aggregation in Local/Global Manager architectures affect decision accuracy, error propagation and token cost.",
+        exp5_title: "AI Developer Intern",
+        exp5_company: "2C Information Technologies | Remote",
+        exp5_date: "June 2026 – July 2026",
+        exp5_desc: "Performed data analysis and preprocessing on the UAH-DriveSet multi-sensor dataset for the DriverMind AI project. Developed PyTorch models for driver behavior classification; the final LSTM reached 74% Macro F1.",
         edu2_title: "High School Education",
         edu2_company: "Şehit Oğuzhan Yaşar Anadolu Lisesi",
-        edu2_date: "2017 – 2020",
+        edu2_date: "2018 – 2021",
         edu2_desc: "Graduation Grade: 95.4",
         languages_title: "Languages & Exams",
         lang_english: "English",
@@ -216,13 +230,19 @@ document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('[data-i18n]').forEach(el => {
             const key = el.getAttribute('data-i18n');
             if (translations[lang][key]) {
-                if (key === 'hero_tagline') {
-                    typeWriter(el, translations[lang][key], 25);
+                if (key === 'hero_greeting') {
+                    typeWriter(el, translations[lang][key], 70);
                 } else {
                     el.textContent = translations[lang][key];
                 }
             }
         });
+
+        // CV button opens the CV in the selected language
+        const cvLink = document.getElementById('hero-cv-link');
+        if (cvLink) {
+            cvLink.href = lang === 'en' ? 'cv/Aleyna_Karaagac_CV_EN.pdf' : 'cv/Aleyna_Karaagac_CV_TR.pdf';
+        }
         
         // Update chatbot placeholders & suggestions
         const chatInputEl = document.getElementById('chat-input');
@@ -398,12 +418,24 @@ document.addEventListener('DOMContentLoaded', () => {
         drawParticles();
     }
 
+    // --- About, Skills, Project & Experience cards: let the border light follow the cursor ---
+    document.querySelectorAll('.about-content, .skill-category, .project-card, .timeline-content').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+            card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        });
+    });
+
     // --- Binary 0 / 1 Matrix Rain Animation (High-Density Consecutive Streams - ACM Gazi Style) ---
     const binaryCanvas = document.getElementById('binary-canvas');
     if (binaryCanvas) {
         const bCtx = binaryCanvas.getContext('2d');
         let bWidth, bHeight, columns, drops = [], streamLengths = [], speeds = [], fontSizes = [], charStreams = [];
         const chars = ['0', '1'];
+
+        // Overall rain speed multiplier (1 = original speed, 0.5 = half speed)
+        const RAIN_SPEED = 0.5;
 
         function initBinaryCanvas() {
             bWidth = binaryCanvas.width = binaryCanvas.parentElement ? binaryCanvas.parentElement.offsetWidth : window.innerWidth;
@@ -419,11 +451,12 @@ document.addEventListener('DOMContentLoaded', () => {
             charStreams = [];
 
             for (let i = 0; i < columns; i++) {
-                drops[i] = Math.floor(Math.random() * -80);
+                // Spread the streams over the screen so it isn't empty at the slower speed
+                drops[i] = Math.floor(Math.random() * (bHeight / 16 + 40)) - 40;
                 streamLengths[i] = Math.floor(Math.random() * 22 + 12); // Consecutive string of 12-34 characters!
                 const isBg = Math.random() > 0.4;
                 fontSizes[i] = isBg ? 16 : 20;
-                speeds[i] = isBg ? (Math.random() * 0.05 + 0.03) : (Math.random() * 0.08 + 0.05); // Smooth calm speed
+                speeds[i] = (isBg ? (Math.random() * 0.05 + 0.03) : (Math.random() * 0.08 + 0.05)) * RAIN_SPEED;
                 
                 charStreams[i] = [];
                 for (let j = 0; j < 60; j++) {
@@ -432,8 +465,43 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
 
-        function drawBinaryMatrix() {
-            bCtx.fillStyle = 'rgba(5, 8, 20, 0.16)';
+        // Fixed 60 steps/second, independent of the display's frame rate.
+        // Without this the rain runs fast on load (few digits, high FPS) and
+        // slows down once the screen fills up and the FPS drops.
+        const STEP_MS = 1000 / 60;
+        const MAX_STEPS_PER_FRAME = 4;
+        let lastFrameTime = null;
+        let stepBacklog = 0;
+
+        function advanceDrops() {
+            for (let i = 0; i < columns; i++) {
+                // Reset stream to top when the entire tail passes bottom
+                if ((drops[i] - streamLengths[i]) * fontSizes[i] > bHeight && Math.random() > 0.96) {
+                    drops[i] = 0;
+                    streamLengths[i] = Math.floor(Math.random() * 22 + 12);
+                }
+                drops[i] += speeds[i];
+            }
+        }
+
+        function drawBinaryMatrix(now) {
+            requestAnimationFrame(drawBinaryMatrix);
+
+            if (lastFrameTime === null) lastFrameTime = now;
+            stepBacklog += Math.min(now - lastFrameTime, 250); // don't jump after a hidden tab
+            lastFrameTime = now;
+            if (stepBacklog < STEP_MS) return; // display faster than 60 FPS: wait
+
+            let steps = 0;
+            while (stepBacklog >= STEP_MS && steps < MAX_STEPS_PER_FRAME) {
+                advanceDrops();
+                stepBacklog -= STEP_MS;
+                steps++;
+            }
+            if (steps === MAX_STEPS_PER_FRAME) stepBacklog = 0;
+
+            // Fade old frames by the same amount per step, so trails keep their length
+            bCtx.fillStyle = `rgba(5, 8, 20, ${1 - Math.pow(1 - 0.16, steps)})`;
             bCtx.fillRect(0, 0, bWidth, bHeight);
 
             for (let i = 0; i < columns; i++) {
@@ -474,22 +542,12 @@ document.addEventListener('DOMContentLoaded', () => {
                     bCtx.fillText(text, colX, charY);
                     bCtx.shadowBlur = 0;
                 }
-
-                // Reset stream to top when the entire tail passes bottom
-                if ((headY - streamLen) * fSize > bHeight && Math.random() > 0.96) {
-                    drops[i] = 0;
-                    streamLengths[i] = Math.floor(Math.random() * 22 + 12);
-                }
-
-                drops[i] += speeds[i];
             }
-
-            requestAnimationFrame(drawBinaryMatrix);
         }
 
         window.addEventListener('resize', initBinaryCanvas);
         initBinaryCanvas();
-        drawBinaryMatrix();
+        requestAnimationFrame(drawBinaryMatrix);
     }
 
     const CHAT_API_URL = (window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
